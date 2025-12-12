@@ -1,0 +1,40 @@
+{
+	"name": "Existing Dockerfile",
+	"build": {
+		// Sets the run context to one level up instead of the .devcontainer folder.
+		"context": "..",
+		// Update the 'dockerFile' property if you aren't using the standard 'Dockerfile' filename.
+		"dockerfile": "../Dockerfile"
+	},
+	"runArgs": ["--name", "ary_indicTrans2", "--privileged", "--cap-add=ALL", "--ipc=host", "--shm-size=15g", "--ulimit", "memlock=-1", "--ulimit", "stack=67108864", "--gpus", "all"],
+	"mounts": [
+		// Mount your local data directory to the container
+		"source=/data,target=/data,type=bind",
+		"source=/shared,target=/shared,type=bind",
+		"source=/home,target=/home,type=bind"
+	],
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"ms-python.python",
+				"ms-python.black-formatter",
+				"Tyriar.sort-lines"
+			]
+		}
+	}
+
+	// Features to add to the dev container. More info: https://containers.dev/features.
+	// "features": {},
+
+	// Use 'forwardPorts' to make a list of ports inside the container available locally.
+	// "forwardPorts": [],
+
+	// Uncomment the next line to run commands after the container is created.
+	// "postCreateCommand": "cat /etc/os-release",
+
+	// Configure tool-specific properties.
+	// "customizations": {},
+
+	// Uncomment to connect as an existing user other than the container default. More info: https://aka.ms/dev-containers-non-root.
+	// "remoteUser": "devcontainer"
+}
