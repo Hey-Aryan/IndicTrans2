@@ -5,6 +5,7 @@ fairseq
 devtest
 checkpoints
 eval_benchmarks
+data/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
