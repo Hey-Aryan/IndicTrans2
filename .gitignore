@@ -9,6 +9,7 @@ data/
 datasets/
 base_checkpoint/
 eval_data/
+eval_*/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
