@@ -10,3 +10,4 @@ mosestokenizer
 ctranslate2
 sentencepiece
 datasets
+huggingface-hub
