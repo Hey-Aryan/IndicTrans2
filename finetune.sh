@@ -36,9 +36,9 @@ fairseq-train $exp_dir/final_bin \
 --fp16 \
 --user-dir model_configs \
 --update-freq=4 \
---distributed-world-size 8 \
+--distributed-world-size 1 \
 --num-workers 24 \
---max-tokens 1024 \
+--max-tokens 16384 \
 --eval-bleu \
 --eval-bleu-args "{\"beam\": 1, \"lenpen\": 1.0, \"max_len_a\": 1.2, \"max_len_b\": 10}" \
 --eval-bleu-detok moses \
