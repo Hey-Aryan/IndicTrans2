@@ -7,6 +7,7 @@ checkpoints
 eval_benchmarks
 data/
 datasets/
+base_checkpoint/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
