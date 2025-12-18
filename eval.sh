@@ -9,7 +9,9 @@
 # Example: bash eval.sh eval_data/in22-gen base_checkpoint/indic-en-preprint/fairseq_model eval_results/in22-gen it2_base hin_Deva,ben_Beng
 
 # bash eval.sh eval_data/in22-gen base_checkpoint/indic-en-preprint/fairseq_model eval_results/in22-gen it2_base "hin_Deva,kas_Arab,pan_Guru"
-# 
+# bash eval.sh eval_data/in22-gen data/ks_pa/model/test_best eval_results/finetune-in22-gen it2_base "hin_Deva,kas_Arab,pan_Guru"
+# bash eval.sh eval_data/in22-gen data/ks_pa/model/soham_fintune eval_results/soham/in22-gen it2_base "kas_Arab"
+
 
 echo `date`
 devtest_data_dir=$1         # path to the evaluation directory (should contain only test files)
