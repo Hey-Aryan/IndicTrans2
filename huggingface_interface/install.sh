@@ -6,12 +6,12 @@ echo "Setting up the environment in the $root_dir"
 # --------------------------------------------------------------
 #          create and activate the virtual environment
 # --------------------------------------------------------------
-echo "Creating a virtual environment with python3"
-conda create -n itv2_hf python=3.9 -y
-conda activate itv2_hf
+# echo "Creating a virtual environment with python3"
+# conda create -n itv2_hf python=3.9 -y
+# conda activate itv2_hf
 
-echo "Installing all the dependencies"
-conda install pip
+echo "Installing all the dependencies in current environment"
+# conda install pip
 python3 -m pip install --upgrade pip
 
 
